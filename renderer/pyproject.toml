@@ -1,0 +1,19 @@
+[project]
+name = "windfoil-macos"
+version = "0.1.0"
+description = "Windfoil text rendering matched to CoreText"
+requires-python = ">=3.13"
+dependencies = ["numpy>=2"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.14"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/windfoil_macos"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
